@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exclusivos</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #000000;
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        h1 {
+            text-align: center;
+            font-size: 42px;
+            margin-bottom: 50px;
+        }
+        .vermelho {
+            color: #ff0000;
+        }
+        .branco {
+            color: #ffffff;
+        }
+        .container {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        .opcao {
+            background-color: #0c0c0c;
+            border: 2px solid #222;
+            border-radius: 12px;
+            padding: 22px;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-bottom: 25px;
+            position: relative;
+            overflow: hidden;
+        }
+        .opcao::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 6px;
+            height: 100%;
+            background: linear-gradient(to bottom, #ff0000 50%, #ffffff 50%);
+        }
+        .opcao:hover {
+            border-color: #444;
+        }
+        .opcao h2 {
+            color: #ffffff;
+            font-size: 22px;
+            text-align: left;
+        }
+        .video-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.9);
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .caixa-video {
+            max-width: 900px;
+            width: 100%;
+        }
+        video {
+            width: 100%;
+            border-radius: 10px;
+        }
+        .fechar {
+            color: white;
+            font-size: 40px;
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1><span class="vermelho">Exclu</span><span class="branco">sivos</span></h1>
+
+    <div class="container">
+
+        <div class="opcao" onclick="abrirVideo('Video11.mov')">
+            <h2>Gêmeos</h2>
+        </div>
+
+        <div class="opcao" onclick="abrirVideo('Video13.MP4')">
+            <h2>Zago</h2>
+        </div>
+
+        <div class="opcao" onclick="abrirVideo('Video.15.MP4')">
+            <h2>canguru</h2>
+        </div>
+
+        <div class="opcao" onclick="abrirVideo('Video9.MP4')">
+            <h2>Paqueta</h2>
+        </div>
+
+        <div class="opcao" onclick="abrirVideo('Video6.MP4')">
+            <h2>Cascavel</h2>
+        </div>
+
+     
